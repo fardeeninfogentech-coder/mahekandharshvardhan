@@ -56,7 +56,7 @@ export default function Events() {
 
 
       <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
-        Wednesday, 23rd January 2027
+        Saturday, 23rd January 2027
       </h2>
 
       <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
@@ -118,7 +118,7 @@ export default function Events() {
       </div>
 
       <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
-        Wednesday, 24th January 2027
+        Sunday, 24th January 2027
       </h2>
 
 
@@ -187,7 +187,7 @@ export default function Events() {
       </div>
 
       <h2 className="playfair-display text-[18px] md:text-xl lg:text-[30px] border px-8 py-2 rounded-xl text-white bg-[#BC610A]">
-        Saturday, 26th January 2027
+        Tuesday, 26th January 2027
       </h2>
 
       <div className="relative w-full md:w-2/3 flex flex-col items-center justify-center bg-[url('/assets/haldi_n2.webp')]  bg-cover bg-no-repeat mt-8 rounded-[10px]">
