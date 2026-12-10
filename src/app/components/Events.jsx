@@ -228,7 +228,7 @@ export default function Events() {
 
   
 
-      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[500px] md:min-h-[900px] lg:min-h-[900px]">
+      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[550px] md:min-h-[900px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -250,7 +250,7 @@ export default function Events() {
         </div>
 
         {/* Content */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-40 md:pt-100">
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-100">
           <h2 className="text-[#BC610A] cormorant-garamond text-[35px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
           </h2>
@@ -274,7 +274,7 @@ export default function Events() {
           </a>
          
 
-          {/* <p className="text-[#BC610A] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
+          <p className="text-[#BC610A] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
             Wedding & Reception
           </p>
 
@@ -293,7 +293,7 @@ export default function Events() {
             target="_blank"
           >
             See the route
-          </a> */}
+          </a>
         </div>
       </div>
 
