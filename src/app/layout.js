@@ -17,7 +17,7 @@ export const metadata= {
 
   openGraph: {
     title: "Mahek & Harshvardhan",
-    description: "Join as they begin their forever. 29, 30 November & 1 December 2026",
+    description: "Join as they begin their forever. 23, 24 & 26 January 2027",
     url: "https://mahekandharshvardhan1.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -35,7 +35,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Mahek & Harshvardhan",
-    description: "Join as they begin their forever. 29, 30 November & 1 December 2026",
+    description: "Join as they begin their forever. 23, 24 & 26 January 2027",
     images: ["/og.jpg"],
   },
 
