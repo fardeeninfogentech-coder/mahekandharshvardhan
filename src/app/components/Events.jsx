@@ -54,7 +54,6 @@ export default function Events() {
         Wedding Events
       </h2>
 
-
       <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
         Saturday, 23rd January 2027
       </h2>
@@ -121,8 +120,7 @@ export default function Events() {
         Sunday, 24th January 2027
       </h2>
 
-
-<div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
+      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -132,45 +130,36 @@ export default function Events() {
           />
         </div>
 
-        
         <Reveal from="bottom" className="absolute bottom-0 right-0 z-10 w-1/3">
-  <img
-    src="/assets/bhaat_bottom.png"
-    alt="Wedding Decoration"
-    className="w-full block rounded-[10px]"
-  />
-</Reveal>
+          <img
+            src="/assets/bhaat_bottom.png"
+            alt="Wedding Decoration"
+            className="w-full block rounded-[10px]"
+          />
+        </Reveal>
 
         {/* Content */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-40 md:pt-60 lg:pt-80">
-            <h2 className="text-[#BC610A] cormorant-garamond text-[30px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#8B2635] cormorant-garamond text-[28px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
             Bhaat & Mehendi
           </h2>
 
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3">
             11:15 am onwards
           </p>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
             14th Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display"
             target="_blank"
           >
             See the route
           </a>
         </div>
       </div>
-
-
-
-
-
-
-
-
 
       <div className="flex items-center w-full mt-16 mb-13">
         <div className="flex-1">
@@ -201,8 +190,8 @@ export default function Events() {
         </Reveal>
 
         {/* Content on Top */}
-        <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-40">
-          <h2 className="text-[#BC610A] cormorant-garamond text-[40px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
+        <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-45 md:mt-70 lg:mt-40">
+          <h2 className="text-[#BC610A] cormorant-garamond text-[40px] md:text-5xl lg:text-[40px] leading-tight font-semibold">
             Haldi
           </h2>
 
@@ -226,8 +215,6 @@ export default function Events() {
         </div>
       </div>
 
-  
-
       <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[550px] md:min-h-[900px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
@@ -250,46 +237,45 @@ export default function Events() {
         </div>
 
         {/* Content */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-100">
-          <h2 className="text-[#BC610A] cormorant-garamond text-[35px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-60 lg:pt-100">
+          <h2 className="text-[#8B2635] cormorant-garamond text-[35px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
           </h2>
-          <p className="text-[#BC610A] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
+          <p className="text-[#8B2635] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
             Baraat
           </p>
-           <p className="text-[#BC610A] playfair-display text-base md:text-lg">
-            2:15 pm onwards <br/>
-           Varmala - 4:15 pm<br /> Pheras - 7:15 pm 
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg">
+            2:15 pm onwards <br />
+            Varmala - 4:15 pm
+            <br /> Pheras - 7:15 pm
           </p>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
             Ground Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display"
             target="_blank"
           >
             See the route
           </a>
-         
 
-          <p className="text-[#BC610A] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
+          <p className="text-[#8B2635] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
             Wedding & Reception
           </p>
 
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg">
             6:15 pm onwards
           </p>
 
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2 text-center">
-            The Maple, P.C. Chandra <br /> Gardens 
-            E.M. Byepass
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2 text-center">
+            The Maple, P.C. Chandra <br /> Gardens E.M. Byepass
           </p>
 
           <a
             href="https://maps.app.goo.gl/YEc5V4F3TKtac7Ye7"
-            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display"
             target="_blank"
           >
             See the route
