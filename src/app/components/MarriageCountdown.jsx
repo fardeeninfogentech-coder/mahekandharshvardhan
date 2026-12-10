@@ -1,86 +1,101 @@
 "use client";
 import { useEffect, useState } from "react";
 
-
 export default function MarriageCountdown() {
-    const TARGET_DATE = new Date("2026-12-01").getTime();
+  const TARGET_DATE = new Date("2027-01-26").getTime();
   const [timeLeft, setTimeLeft] = useState({
-  days: 14,
-  hours: 12,
-  minutes: 28,
-  seconds: 0, 
-});
+    days: 14,
+    hours: 12,
+    minutes: 28,
+    seconds: 0,
+  });
 
-useEffect(() => {
-  const updateCountdown = () => {
-    const now = new Date().getTime();
-    const diff = TARGET_DATE - now;
+  useEffect(() => {
+    const updateCountdown = () => {
+      const now = new Date().getTime();
+      const diff = TARGET_DATE - now;
 
-    if (diff <= 0) {
+      if (diff <= 0) {
+        setTimeLeft({
+          days: 0,
+          hours: 0,
+          minutes: 0,
+          seconds: 0,
+        });
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+      const hours = Math.floor(
+        (diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
+      );
+
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
       setTimeLeft({
-        days: 0,
-        hours: 0,
-        minutes: 0,
-        seconds: 0,
+        days,
+        hours,
+        minutes,
+        seconds,
       });
-      return;
-    }
+    };
 
-    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    updateCountdown();
 
-    const hours = Math.floor(
-      (diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
-    );
+    // Update every second
+    const interval = setInterval(updateCountdown, 1000);
 
-    const minutes = Math.floor(
-      (diff % (1000 * 60 * 60)) / (1000 * 60)
-    );
+    return () => clearInterval(interval);
+  }, []);
 
-    const seconds = Math.floor(
-      (diff % (1000 * 60)) / 1000
-    );
+  return (
+    <>
+      <div className="bg-[url('/assets/bg_four.webp')] bg-cover bg-no-repeat">
+        <h2 className="text-[20px] md:text-xl lg:text-[16px] text-center text-[#BC610A] pt-10 md:pt-11 lg:pt-10 3xl:pt-25 cormorant-garamond uppercase font-bold">
+          Counting down to the celebration
+        </h2>
 
-    setTimeLeft({
-      days,
-      hours,
-      minutes,
-      seconds,
-    });
-  };
-
-  updateCountdown();
-
-  // Update every second
-  const interval = setInterval(updateCountdown, 1000);
-
-  return () => clearInterval(interval);
-}, []);
-
-    return (
-        <>
-            <div className="bg-[url('/assets/bg_four.webp')] bg-cover bg-no-repeat">
-               
-                    <h2 className="text-[20px] md:text-xl lg:text-[16px] text-center text-[#BC610A] pt-18 md:pt-11 lg:pt-10 3xl:pt-25 font-cormorant-garamond uppercase font-bold">Counting down to the celebration</h2> 
-                     
-                    <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">
-                       <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-                         <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] font-cormorant-garamond"> {timeLeft.days}</h2>
-                          <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black font-cormorant-garamond uppercase">Days </h2>
-                       </div>
-                        <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-                         <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] font-cormorant-garamond"> {timeLeft.hours}</h2>
-                          <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black font-cormorant-garamond uppercase">Hours</h2>
-                       </div>
-                       <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-                         <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] font-cormorant-garamond"> {timeLeft.minutes}</h2>
-                          <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black font-cormorant-garamond uppercase">Minutes</h2>
-                       </div>
-                       <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-                         <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] font-cormorant-garamond">{timeLeft.seconds}</h2>
-                          <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black font-cormorant-garamond uppercase">Seconds</h2>
-                       </div>
-                    </div>
-            </div>
-        </>
-    );
-} 
+        <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">
+          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+              {" "}
+              {timeLeft.days}
+            </h2>
+            <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black playfair-display uppercase">
+              Days{" "}
+            </h2>
+          </div>
+          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+              {" "}
+              {timeLeft.hours}
+            </h2>
+            <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black playfair-display uppercase">
+              Hours
+            </h2>
+          </div>
+          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+              {" "}
+              {timeLeft.minutes}
+            </h2>
+            <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black playfair-display uppercase">
+              Minutes
+            </h2>
+          </div>
+          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+              {timeLeft.seconds}
+            </h2>
+            <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black playfair-display uppercase">
+              Seconds
+            </h2>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

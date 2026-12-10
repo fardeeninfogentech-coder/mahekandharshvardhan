@@ -49,7 +49,7 @@ export default function BottomNavigation() {
             className="flex min-w-0 flex-col items-center justify-center gap-1 px-0.5 py-2 transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-white"
           >
             <NavIcon name={item.icon} />
-            <span className="whitespace-nowrap font-cormorant-garamond text-[9px] font-semibold leading-none sm:text-[10px] mt-1">
+            <span className="whitespace-nowrap playfair-display text-[9px] font-semibold leading-none sm:text-[10px] mt-1">
               {item.label}
             </span>
           </a>

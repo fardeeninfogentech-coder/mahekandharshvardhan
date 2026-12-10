@@ -5,13 +5,13 @@ const days = [
   { date: "Dec", icon: "🌤️", high: 30, low: 14, note: "Clear skies" },
 ];
 
-const requestNames = ["With Warm Regards"];
+const requestNames = ["Awaiting your presence", "The Mishra Family."];
 
 const requestNames2 = [
-  "Omprakash, Manoj,  Manish",
-  
-  "&",
-  "Sanghi Family",
+  "Mahesh Kumar Mishra",
+  "9831051939",
+  "Rajeev Kumar Mishra",
+  "9831699999",
 ];
 
 export default function Weather() {
@@ -35,7 +35,7 @@ export default function Weather() {
           {requestNames.map((name) => (
             <p
               key={name}
-              className="text-[18px] md:text-2xl text-[#f6e6dc] font-serif uppercase"
+              className="text-[16px] md:text-2xl text-[#f6e6dc] font-serif uppercase"
             >
               {name}
             </p>

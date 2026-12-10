@@ -2,33 +2,31 @@
 
 const venues = [
   {
-    title: <>At <br/> Goenka Farm, Bhandara Road, Nagpur</>,
+    title: (
+      <>
+        At <br /> The Maple, P.C. Chandra Gardens E.M. Byepass
+      </>
+    ),
     // place: "Hotel Marudhar Palace",
     // image: "/assets/marudhar.webp",
-    link: "https://maps.app.goo.gl/k4HHPvMQXwFzEyUV9",
+    link: "https://maps.app.goo.gl/YEc5V4F3TKtac7Ye7",
   },
-
-
 ];
 
 export default function Venues() {
   return (
-    <section id="venue" className="w-full scroll-mt-6 px-4 md:px-10 py-20 flex flex-col items-center">
+    <section
+      id="venue"
+      className="w-full scroll-mt-6 px-4 md:px-10 py-20 flex flex-col items-center"
+    >
       {/* Heading */}
       <h2
-        className="text-[#BC610A] font-cormorant-garamond text-center
+        className="text-[#BC610A] cormorant-garamond text-center
             md:text-4xl text-[26px] lg:text-[50px] leading-tight mt-2 font-semibold"
       >
         With Our Hearts With Your Presence
       </h2>
 
-  <h2
-        className="text-[#BC610A] font-cormorant-garamond text-center
-            md:text-3xl text-[19px] lg:text-[40px] leading-tight mt-2 font-semibold"
-      >
-       29th & 30th - November 2026 <br/>
-1st December 2026
-      </h2>
 
       {/* Pin icon */}
       <svg
@@ -43,19 +41,9 @@ export default function Venues() {
       <div className="mt-5 w-full max-w-4xl grid grid-cols-1 md:grid-cols-1 gap-6 md:gap-8">
         {venues.map((v) => (
           <div key={v.title} className="flex flex-col items-center text-center">
-            {/* <div className="w-full aspect-[4/3] overflow-hidden rounded-xl shadow-[0_20px_40px_rgba(0,0,0,0.18)]">
-              <img
-                src={v.image}
-                alt={v.title}
-                className="w-full h-full object-cover"
-              />
-            </div> */}
-
-            <h3 className="text-xl text-[#BC610A] font-serif">
-              {v.title}
-            </h3>
-
           
+
+            <h3 className="text-[18px] text-[#BC610A] font-serif">{v.title}</h3>
 
             <a
               href={v.link}
@@ -65,27 +53,59 @@ export default function Venues() {
               py-3 text-sm text-[#BC610A] font-serif
               hover:bg-[#BC610A] hover:text-white transition-colors"
             >
-              Tap for location
+              Tap For Location
             </a>
           </div>
         ))}
       </div>
-      <div className="flex flex-col-1 gap-4 justify-center items-center md:mt-22 mt-12">
+      {/* <div className="flex flex-col-1 gap-4 justify-center items-center md:mt-22 mt-12">
         <a href="https://www.instagram.com/theinvitearc/" target="_blank">
-          <img
-            src="/assets/instagram.png"
-            alt="icon"
-            className="w-5 h-5"
-          />
+          <img src="/assets/instagram.png" alt="icon" className="w-5 h-5" />
         </a>
       </div>
-      <p className="text-xl md:text-xl lg:text-[20px] text-[#BC610A] mt-2 md:mt-2 text-center font-cormorant-garamond">
+      <p className="text-xl md:text-xl lg:text-[20px] text-[#BC610A] mt-2 md:mt-2 text-center playfair-display">
         ©
         <a href="https://invitearc.com/" target="_blank">
-          InviteArc 
+          InviteArc
         </a>
-         2026
-      </p>
+        2026
+      </p> */}
+
+<div className="flex flex-col justify-center items-center mb-14 md:mt-22 mt-12">
+          <a
+            href="https://invitearc.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className=" flex items-center"
+          >
+            {" "}
+            <img
+              src="/assets/invite.png"
+              alt="Wedding Logo"
+              className="md:w-17 w-15"
+            />
+          </a>
+
+          <a
+            href="https://www.instagram.com/theinvitearc/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className=" flex items-center gap-3 font-serif text-[16px] md:text-[18px] text-[#BC610A] mt-2"
+          >
+            <img
+              src="/assets/instagram.png"
+              alt="Instagram"
+              className="object-contain h-4 w-5"
+            />
+
+            <span>Follow us on Instagram</span>
+          </a>
+        </div>
+
+
+
+
+
     </section>
   );
 }

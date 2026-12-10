@@ -24,13 +24,13 @@ export default function LadkiWeather() {
      md:px-8 py-8"
       >
         <h2
-          className="text-[#BC610A] font-cormorant-garamond text-center
+          className="text-[#BC610A] playfair-display text-center
             md:text-5xl text-[30px] lg:text-[80px] leading-tight mt-2 font-semibold"
         >
           Udaipur Weather
         </h2>
 
-        <p className="text-center italic text-[#a0575a] font-cormorant-garamond text-base md:text-lg mt-2">
+        <p className="text-center italic text-[#a0575a] playfair-display text-base md:text-lg mt-2">
           November and December brings sunny days, pleasant afternoons and cool desert evenings.
         </p>
 
@@ -47,15 +47,15 @@ export default function LadkiWeather() {
                 {d.date}
               </span>
 
-              <span className="mt-2 text-3xl text-[#BC610A] font-cormorant-garamond">
+              <span className="mt-2 text-3xl text-[#BC610A] playfair-display">
                 {d.high}°
               </span>
 
-              <span className="mt-2 text-xl text-[#a0575a] font-cormorant-garamond">
+              <span className="mt-2 text-xl text-[#a0575a] playfair-display">
                 {d.low}°
               </span>
 
-              <span className="mt-3 italic text-sm text-[#a0575a] font-cormorant-garamond">
+              <span className="mt-3 italic text-sm text-[#a0575a] playfair-display">
                 {d.note}
               </span>
             </div>

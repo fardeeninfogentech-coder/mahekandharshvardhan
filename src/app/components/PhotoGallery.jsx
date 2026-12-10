@@ -38,11 +38,11 @@ export default function PhotoGallery() {
     <section id="photos" className="w-full scroll-mt-6 overflow-x-clip">
       {/* Heading */}
       <div className="flex flex-col justify-center mt-0 lg:mt-20 items-center">
-        <p className="md:text-2xl text-[16px] text-[#BC610A] font-cormorant-garamond">
+        <p className="md:text-2xl text-[16px] text-[#BC610A] playfair-display">
           Our little album
         </p>
         <h2
-          className="text-[#BC610A] font-cormorant-garamond text-center
+          className="text-[#BC610A] playfair-display text-center
             md:text-5xl text-[30px] lg:text-[80px] leading-tight mt-2 font-semibold"
         >
           Photo Gallery
@@ -97,7 +97,7 @@ export default function PhotoGallery() {
           {/* Cover hint */}
           {flipped === 0 && (
             <div className="absolute inset-0 z-[100] flex items-center justify-center rounded-2xl bg-black/10 opacity-0 hover:opacity-100 transition-opacity">
-              <span className="bg-white/90 px-5 py-2 rounded-full text-[#BC610A] font-cormorant-garamond text-xl">
+              <span className="bg-white/90 px-5 py-2 rounded-full text-[#BC610A] playfair-display text-xl">
                 Click to open
               </span>
             </div>

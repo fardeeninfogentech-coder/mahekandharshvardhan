@@ -62,12 +62,12 @@ export default function Wardrobe() {
       {/* Heading */}
       <div className="flex flex-col justify-center mt-20 lg:mt-40 items-center">
         <h2
-          className="text-[#BC610A] font-cormorant-garamond text-center
+          className="text-[#BC610A] playfair-display text-center
             md:text-5xl text-[30px] lg:text-[80px] leading-tight mt-2 font-semibold"
         >
           Wardrobe Guide
         </h2>
-        <p className="md:text-2xl text-[16px] text-[#BC610A] font-cormorant-garamond">
+        <p className="md:text-2xl text-[16px] text-[#BC610A] playfair-display">
           Let’s help you pack for the wedding
         </p>
       </div>
