@@ -24,10 +24,10 @@ export default function Weather() {
 
       {/* Special request card */}
       <div
-        className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#8c1212] to-[#5c0505]
+        className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#BC610A] to-[#BC610A]
         border border-[#a8641a]/60 px-6 py-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.25)] mt-26"
       >
-        <p className="text-[18px] tracking-[0.3em] font-bold uppercase text-[#d4a63c]">
+        <p className="text-[22px] tracking-[0.3em] font-bold uppercase text-[#fff]">
           RSVP
         </p>
 
