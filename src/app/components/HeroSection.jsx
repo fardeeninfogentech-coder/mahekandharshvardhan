@@ -10,7 +10,7 @@ export default function HeroSection() {
         <div
           className="sticky top-0 w-full min-h-screen -mb-[100vh] bg-top bg-no-repeat"
           style={{
-            backgroundImage: "url('/assets/family-bg_new2.webp')",
+            backgroundImage: "url('/assets/family-bg_new3.png')",
             backgroundColor: "#faf4e8",
             backgroundSize: "100% 100%",
           }}
@@ -18,7 +18,7 @@ export default function HeroSection() {
         {/* SCROLLING CONTENT */}
         <div className="relative z-10 flex w-full flex-col items-center px-4 py-10 pb-28 sm:px-8 md:px-12 lg:px-16 mt-20 px-10">
           {/* GANESH */}
-          <div className="mt-4 flex flex-col items-center justify-center md:mt-8">
+          <div className="mt-0 flex flex-col items-center justify-center md:mt-8">
             <img
               src="/assets/ganes.png"
               alt="Shree Ganesh"
@@ -30,7 +30,7 @@ export default function HeroSection() {
             </p>
             <p className="text-[14px] md:text-2xl text-[#BC610A] playfair-display text-center mt-2">
               परम पूज्य संत गुरु जन एवं पितृ <br />
-              देवताओ को शुभाशीर्वाद | <br />
+              देवताओ को शुभाशीर्वाद। <br />
             </p>
           </div>
 

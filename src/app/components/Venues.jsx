@@ -20,25 +20,25 @@ export default function Venues() {
       className="w-full scroll-mt-6 px-4 md:px-10 py-20 flex flex-col items-center"
     >
       {/* Heading */}
-      <h2
+      {/* <h2
         className="text-[#BC610A] cormorant-garamond text-center
             md:text-4xl text-[26px] lg:text-[50px] leading-tight mt-2 font-semibold"
       >
         With Our Hearts With Your Presence
-      </h2>
+      </h2> */}
 
 
       {/* Pin icon */}
-      <svg
+      {/* <svg
         className="mt-4 w-8 h-8 text-[#b8903a]"
         viewBox="0 0 24 24"
         fill="currentColor"
       >
         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
-      </svg>
+      </svg> */}
 
       {/* Cards */}
-      <div className="mt-5 w-full max-w-4xl grid grid-cols-1 md:grid-cols-1 gap-6 md:gap-8">
+      {/* <div className="mt-5 w-full max-w-4xl grid grid-cols-1 md:grid-cols-1 gap-6 md:gap-8">
         {venues.map((v) => (
           <div key={v.title} className="flex flex-col items-center text-center">
           
@@ -57,7 +57,7 @@ export default function Venues() {
             </a>
           </div>
         ))}
-      </div>
+      </div> */}
       {/* <div className="flex flex-col-1 gap-4 justify-center items-center md:mt-22 mt-12">
         <a href="https://www.instagram.com/theinvitearc/" target="_blank">
           <img src="/assets/instagram.png" alt="icon" className="w-5 h-5" />
@@ -71,7 +71,7 @@ export default function Venues() {
         2026
       </p> */}
 
-<div className="flex flex-col justify-center items-center mb-14 md:mt-22 mt-12">
+<div className="flex flex-col justify-center items-center mb-14 md:mt-22 mt-2">
           <a
             href="https://invitearc.com/"
             target="_blank"

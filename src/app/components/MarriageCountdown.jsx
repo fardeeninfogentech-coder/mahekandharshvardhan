@@ -54,13 +54,13 @@ export default function MarriageCountdown() {
   return (
     <>
       <div className="bg-[url('/assets/bg_four.webp')] bg-cover bg-no-repeat">
-        <h2 className="text-[20px] md:text-xl lg:text-[16px] text-center text-[#BC610A] pt-10 md:pt-11 lg:pt-10 3xl:pt-25 cormorant-garamond uppercase font-bold">
-          Counting down to the celebration
+        <h2 className="text-[26px] md:text-xl lg:text-[16px] text-center text-[#BC610A] pt-10 md:pt-11 lg:pt-10 3xl:pt-25 cormorant-garamond font-semibold">
+          Counting Down To The Celebration:
         </h2>
 
         <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">
-          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.days}
             </h2>
@@ -68,8 +68,8 @@ export default function MarriageCountdown() {
               Days{" "}
             </h2>
           </div>
-          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md ">
+            <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.hours}
             </h2>
@@ -77,8 +77,8 @@ export default function MarriageCountdown() {
               Hours
             </h2>
           </div>
-          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.minutes}
             </h2>
@@ -86,8 +86,8 @@ export default function MarriageCountdown() {
               Minutes
             </h2>
           </div>
-          <div className="border px-5 py-2 bg-[#F8F4EA] border-[#BC610A] rounded-md">
-            <h2 className="text-[30px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display">
+          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+            <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {timeLeft.seconds}
             </h2>
             <h2 className="text-[10px] md:text-2xl lg:text-[15px] text-center text-black playfair-display uppercase">
