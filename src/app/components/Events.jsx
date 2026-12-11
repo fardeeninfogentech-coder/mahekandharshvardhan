@@ -54,11 +54,11 @@ export default function Events() {
         Wedding Events
       </h2>
 
-      <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
+      {/* <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
         Saturday, 23rd January 2027
-      </h2>
+      </h2> */}
 
-      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
+      <div className="relative w-full md:w-2/3 mt-12 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -82,8 +82,8 @@ export default function Events() {
           <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2>
- <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
-             Saturday, 23rd January 2027
+          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
+            Saturday, 23rd January 2027
           </p>
           <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
             Tilak - 5:15 pm <br /> Sangeet - 7:15 pm
@@ -122,7 +122,7 @@ export default function Events() {
         Sunday, 24th January 2027
       </h2> */}
 
-      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
+      <div className="relative w-full md:w-2/3 mt-4 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -141,12 +141,16 @@ export default function Events() {
         </Reveal>
 
         {/* Content */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-40 md:pt-60 lg:pt-80">
-          <h2 className="text-[#8B2635] great-vibes-regular text-[28px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
-            Bhaat & Mehendi
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-37 md:pt-60 lg:pt-80">
+          <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+            Bhaat & Mehendi 
           </h2>
-<p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3">
-                   Sunday, 24th January 2027
+           <h2 className="text-[#8B2635] parisienne-regular text-[18px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           
+            Tints of Tradition
+          </h2>
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3">
+            Sunday, 24th January 2027
           </p>
           <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
             11:15 am
@@ -179,9 +183,7 @@ export default function Events() {
         </div>
       </div>
 
-      {/* <h2 className="playfair-display text-[18px] md:text-xl lg:text-[30px] border px-8 py-2 rounded-xl text-white bg-[#BC610A]">
-        Tuesday, 26th January 2027
-      </h2> */}
+    
 
       <div className="relative w-full md:w-2/3 flex flex-col items-center justify-center bg-[url('/assets/haldi_n2.webp')]  bg-cover bg-no-repeat mt-8 rounded-[10px]">
         {/* Background Image */}
@@ -198,8 +200,8 @@ export default function Events() {
           <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold">
             Haldi
           </h2>
-<p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
-                   Tuesday, 26th January 2027
+          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
+            Tuesday, 26th January 2027
           </p>
           <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2">
             8:15 am
@@ -221,7 +223,21 @@ export default function Events() {
         </div>
       </div>
 
-      <div className="relative w-full md:w-2/3 mt-8 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[900px] lg:min-h-[900px]">
+       <div className="flex items-center w-full mt-16 mb-13">
+        <div className="flex-1">
+          <div className="border-t-2 border-[#BC610A]" />
+          <div className="border-t border-[#BC610A] mt-1" />
+        </div>
+
+        <span className="mx-4 text-[#BC610A] text-lg">✦</span>
+
+        <div className="flex-1">
+          <div className="border-t-2 border-[#BC610A]" />
+          <div className="border-t border-[#BC610A] mt-1" />
+        </div>
+      </div>
+
+      <div className="relative w-full md:w-2/3 mt-4 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[900px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -248,15 +264,11 @@ export default function Events() {
             Wedding
           </h2>
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-3">
-                   Tuesday, 26th January 2027
+            Tuesday, 26th January 2027
           </p>
-          {/* <p className="text-[#5A5B33] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
-            Baraat
-          </p> */}
+
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
-          <b>Baraat -</b> 2:15 pm
-            {/* Varmala - 4:15 pm
-            <br /> Pheras - 7:15 pm */}
+            <b>Baraat -</b> 2:15 pm
           </p>
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2">
             Ground Floor, Ekta Residency <br />
@@ -270,17 +282,10 @@ export default function Events() {
             See the route
           </a>
 
-          {/* <p className="text-[#5A5B33] playfair-display text-[20px] md:text-lg mt-1 font-semibold">
-            Wedding & Reception
-          </p> */}
-<p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
-           {/* Baraat - 2:15 pm <br /> */}
-           <b>Varmala -</b>  4:15 pm
+          <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
+            <b>Varmala -</b> 4:15 pm
             <br /> <b>Pheras -</b> 7:15 pm
           </p>
-          {/* <p className="text-[#5A5B33] playfair-display text-base md:text-lg">
-            6:15 pm onwards
-          </p> */}
 
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2 text-center">
             The Maple, P.C. Chandra <br /> Gardens, E.M. Byepass
@@ -309,54 +314,6 @@ export default function Events() {
           <div className="border-t border-[#BC610A] mt-1" />
         </div>
       </div>
-
-      {/* <div className="relative flex flex-col text-center overflow-hidden rounded-2xl px-11 py-0 md:px-19 lg:px-13 md:mt-20 mt-8">
-        <div className="relative z-10 flex flex-col md:mt-45 mt-10">
-          <div className="mt-8 flex flex-col items-center text-center md:mt-10">
-            <img
-              src="/assets/groom.webp"
-              alt="Wedding Logo"
-              className="w-[80px] sm:w-[150px] md:w-[200px]"
-            />
-          </div>
-          <h2 className="text-[#702B36] playfair-display text-[28px] md:text-3xl lg:text-[50px] font-semibold mt-2">
-            Groom's Side
-          </h2>
-          <p className="text-[#702B36]  playfair-display text-[16px] md:text-base mt-2 font-semibold">
-            Bhai Sureshkumar Rameshwardasji Lohiya
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-sm md:text-base mt-2">
-            <span className="text-[15px] md:text-base lg:text-xl  playfair-display font-semibold">
-              Deepak R. Lohia Pvt. Ltd.
-            </span>
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-[14px] md:text-base">
-            (Engineers & Contractors)
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-sm md:text-base mt-2">
-            <span className="text-[15px] md:text-base lg:text-xl  playfair-display font-semibold">
-              Gondia Residence:
-            </span>
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-[14px] md:text-base">
-            Amrut Kunj, Sarafa Line, Gondia – 441601
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-sm md:text-base mt-2">
-            <span className="text-[15px] md:text-base lg:text-xl  playfair-display font-semibold">
-              Nagpur Residence:
-            </span>
-          </p>
-
-          <p className="text-[#702B36]  playfair-display text-[14px] md:text-base">
-            38/39, Arsh, Gawande Layout, Pratap Nagar, Nagpur, Maharashtra.
-          </p>
-        </div>
-      </div> */}
     </div>
   );
 }
