@@ -82,6 +82,10 @@ export default function Events() {
           <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2>
+           <h2 className="text-[#f0d9a4] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           
+           (Glitter & Grooves) 
+          </h2>
           <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
             Saturday, 23rd January 2027
           </p>
@@ -145,15 +149,16 @@ export default function Events() {
           <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
             Bhaat & Mehendi 
           </h2>
-           <h2 className="text-[#8B2635] parisienne-regular text-[18px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           <h2 className="text-[#8B2635] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
-            Tints of Tradition
+           (Tints of Tradition) 
           </h2>
           <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3">
             Sunday, 24th January 2027
           </p>
           <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
-            11:15 am
+          <b> Mehendi -</b> 11:15 am <br/>
+          <b> Bhaat -</b> 1:15 pm
           </p>
           <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
             14th Floor, Ekta Residency <br />
@@ -199,6 +204,10 @@ export default function Events() {
         <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-45 md:mt-70 lg:mt-40">
           <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold">
             Haldi
+          </h2>
+           <h2 className="text-[#BC610A] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           
+           (Yellow Affair) 
           </h2>
           <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
             Tuesday, 26th January 2027
@@ -262,6 +271,10 @@ export default function Events() {
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-60 lg:pt-100">
           <h2 className="text-[#5A5B33] great-vibes-regular text-[30px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
+          </h2>
+          <h2 className="text-[#5A5B33] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           
+           (Entwined In Eternity) 
           </h2>
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-3">
             Tuesday, 26th January 2027

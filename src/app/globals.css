@@ -1,9 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Niconne&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Niconne&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -39,18 +39,21 @@ body {
   font-family: "Pinyon Script", cursive;
 }
 
-.playfair-display{
-  font-family: "Playfair Display", serif;}
+.playfair-display {
+  font-family: "Playfair Display", serif;
+}
 
 .great-vibes-regular {
-  font-family: "Great Vibes", cursive;}
+  font-family: "Great Vibes", cursive;
+}
 
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+}
 
-  .parisienne-regular {
-  font-family: "Parisienne", cursive;}
-
-.niconne{
-  font-family: "Niconne", cursive;}
+.niconne {
+  font-family: "Niconne", cursive;
+}
 
 .floating-petal {
   position: absolute;
@@ -100,41 +103,44 @@ body {
   }
 }
 
-@media (max-width: 768px){
-@keyframes petalFall{
+@media (max-width: 768px) {
+  @keyframes petalFall {
+    0% {
+      transform: translateY(-100px) translateX(0px) scale(var(--scale))
+        rotate(var(--rotate));
+      opacity: 0;
+    }
 
-  0%{
-    transform: translateY(-100px) translateX(0px) scale(var(--scale)) rotate(var(--rotate));
-    opacity:0;
+    10% {
+      opacity: 1;
+    }
+
+    25% {
+      transform: translateY(200px) translateX(-20px) scale(var(--scale))
+        rotate(calc(var(--rotate) + 60deg));
+    }
+
+    50% {
+      transform: translateY(400px) translateX(20px) scale(var(--scale))
+        rotate(calc(var(--rotate) + 120deg));
+    }
+
+    75% {
+      transform: translateY(600px) translateX(-15px) scale(var(--scale))
+        rotate(calc(var(--rotate) + 200deg));
+    }
+
+    75% {
+      transform: translateY(800px) translateX(-15px) scale(var(--scale))
+        rotate(calc(var(--rotate) + 200deg));
+    }
+
+    100% {
+      transform: translateY(1200px) translateX(10px) scale(var(--scale))
+        rotate(calc(var(--rotate) + 260deg));
+      opacity: 0;
+    }
   }
-
-  10%{
-    opacity:1;
-  }
-
-  25%{
-    transform: translateY(200px) translateX(-20px) scale(var(--scale)) rotate(calc(var(--rotate) + 60deg));
-  }
-
-  50%{
-    transform: translateY(400px) translateX(20px) scale(var(--scale)) rotate(calc(var(--rotate) + 120deg));
-  }
-
-  75%{
-    transform: translateY(600px) translateX(-15px) scale(var(--scale)) rotate(calc(var(--rotate) + 200deg));
-  }
-  
-  75%{
-    transform: translateY(800px) translateX(-15px) scale(var(--scale)) rotate(calc(var(--rotate) + 200deg));
-  }
-
-  100%{
-    transform: translateY(1200px) translateX(10px) scale(var(--scale)) rotate(calc(var(--rotate) + 260deg));
-    opacity:0;
-  }
-
-
-}
 }
 
 /* Desktop (lg and above) */
@@ -176,10 +182,9 @@ body {
   }
 }
 
-
-
 @keyframes jhoomer-swing {
-  0%, 100% {
+  0%,
+  100% {
     transform: rotate(-3deg);
   }
   50% {
