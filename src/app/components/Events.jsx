@@ -82,7 +82,7 @@ export default function Events() {
           <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2>
-           <h2 className="text-[#f0d9a4] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           <h2 className="text-[#f0d9a4] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
            (Glitter & Grooves) 
           </h2>
@@ -149,7 +149,7 @@ export default function Events() {
           <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
             Bhaat & Mehendi 
           </h2>
-           <h2 className="text-[#8B2635] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           <h2 className="text-[#8B2635] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
            (Tints of Tradition) 
           </h2>
@@ -205,7 +205,7 @@ export default function Events() {
           <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold">
             Haldi
           </h2>
-           <h2 className="text-[#BC610A] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+           <h2 className="text-[#BC610A] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
            (Yellow Affair) 
           </h2>
@@ -272,7 +272,7 @@ export default function Events() {
           <h2 className="text-[#5A5B33] great-vibes-regular text-[30px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
           </h2>
-          <h2 className="text-[#5A5B33] playfair-display text-[15px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#5A5B33] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
            (Entwined In Eternity) 
           </h2>

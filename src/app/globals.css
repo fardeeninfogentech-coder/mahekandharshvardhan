@@ -4,6 +4,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Niconne&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -54,6 +55,10 @@ body {
 .niconne {
   font-family: "Niconne", cursive;
 }
+
+.italianno-regular {
+  font-family: "Italianno", cursive;}
+
 
 .floating-petal {
   position: absolute;
