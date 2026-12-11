@@ -10,14 +10,22 @@ export default function HeroSection() {
         <div
           className="sticky top-0 w-full min-h-screen -mb-[100vh] bg-top bg-no-repeat"
           style={{
-            backgroundImage: "url('/assets/family-bg_new3.png')",
+            backgroundImage: "url('/assets/family-bg_new4.webp')",
             backgroundColor: "#faf4e8",
             backgroundSize: "100% 100%",
           }}
         />
         {/* SCROLLING CONTENT */}
-        <div className="relative z-10 flex w-full flex-col items-center px-4 py-10 pb-28 sm:px-8 md:px-12 lg:px-16 mt-20 px-10">
-          {/* GANESH */}
+    
+        <div className="relative z-10 flex w-full flex-col items-center">
+       
+           <img
+              src="/assets/bg_top.webp"
+              alt="Shree Ganesh"
+              className="w-full"
+            />
+             <div className=" sm:px-8 md:px-12 lg:px-16 px-10">
+             
           <div className="mt-0 flex flex-col items-center justify-center md:mt-8">
             <img
               src="/assets/ganes.png"
@@ -44,7 +52,14 @@ export default function HeroSection() {
           </div>
 
           <LadkeDetails />
-        </div>
+       </div>
+
+       <img
+              src="/assets/bg_bottom.webp"
+              alt="Shree Ganesh"
+              className="w-full"
+            />
+        </div>  
       </section>
     </>
   );

@@ -17,7 +17,7 @@ export default function Venues() {
   return (
     <section
       id="venue"
-      className="w-full scroll-mt-6 px-4 md:px-10 py-20 flex flex-col items-center"
+      className="w-full scroll-mt-6 px-4 md:px-10 pt-20 flex flex-col items-center"
     >
       {/* Heading */}
       {/* <h2
@@ -71,7 +71,7 @@ export default function Venues() {
         2026
       </p> */}
 
-<div className="flex flex-col justify-center items-center mb-14 md:mt-22 mt-2">
+<div className="flex flex-col justify-center items-center md:mt-22 mt-2">
           <a
             href="https://invitearc.com/"
             target="_blank"
