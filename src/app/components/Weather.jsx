@@ -5,9 +5,10 @@ const days = [
   { date: "Dec", icon: "🌤️", high: 30, low: 14, note: "Clear skies" },
 ];
 
-const requestNames = ["Awaiting your presence", "The Mishra Family."];
+const requestNames = ["Awaiting your presence" ];
 
 const requestNames2 = [
+  "The Mishra Family.",
   "Mahesh Kumar Mishra",
   "9831051939",
   "Rajeev Kumar Mishra",
