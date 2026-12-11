@@ -78,7 +78,7 @@ export default function Events() {
         </Reveal>
 
         {/* Content */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-50 md:pt-100">
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-44 md:pt-100">
           <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2>
