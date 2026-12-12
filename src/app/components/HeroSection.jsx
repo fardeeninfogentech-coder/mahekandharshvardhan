@@ -26,7 +26,7 @@ export default function HeroSection() {
           <div className=" sm:px-8 md:px-12 lg:px-16 px-10">
             <div className="mt-0 flex flex-col items-center justify-center md:mt-8">
               <img
-                src="/assets/ganes.png"
+                src="/assets/ganesha.png"
                 alt="Shree Ganesh"
                 className="w-[100px] sm:w-[120px] md:w-[150px]"
               />
