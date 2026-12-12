@@ -79,12 +79,12 @@ export default function Events() {
 
         {/* Content */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-44 md:pt-100">
-          <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
+          {/* <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
-          </h2>
-           <h2 className="text-[#f0d9a4] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          </h2> */}
+           <h2 className="text-[#f0d9a4] italianno-regular text-[32px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
-           (Glitter & Grooves) 
+           Glitter & Grooves
           </h2>
           <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
             Saturday, 23rd January 2027
@@ -207,7 +207,7 @@ export default function Events() {
           </h2>
            <h2 className="text-[#BC610A] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
            
-           (Yellow Affair) 
+           (Denim - Yellow Affair) 
           </h2>
           <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
             Tuesday, 26th January 2027

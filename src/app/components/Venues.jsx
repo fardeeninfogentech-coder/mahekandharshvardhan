@@ -17,7 +17,7 @@ export default function Venues() {
   return (
     <section
       id="venue"
-      className="w-full scroll-mt-6 px-4 md:px-10 pt-20 flex flex-col items-center"
+      className="w-full scroll-mt-6 px-4 md:px-10 pb-10 pt-6 flex flex-col items-center"
     >
       {/* Heading */}
       {/* <h2
