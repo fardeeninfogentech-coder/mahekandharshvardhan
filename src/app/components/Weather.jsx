@@ -36,7 +36,7 @@ export default function Weather() {
           {requestNames.map((name) => (
             <p
               key={name}
-              className="text-[16px] md:text-2xl text-[#f6e6dc] font-serif uppercase"
+              className="text-[22px] md:text-2xl text-[#f6e6dc] font-serif"
             >
               {name}
             </p>
