@@ -1,11 +1,7 @@
+
 "use client";
 
-const days = [
-  { date: "Nov", icon: "☀️", high: 31, low: 15, note: "Sunny & pleasant" },
-  { date: "Dec", icon: "🌤️", high: 30, low: 14, note: "Clear skies" },
-];
-
-const requestNames = ["Awaiting your presence" ];
+const requestNames = ["Awaiting your presence"];
 
 const requestNames2 = [
   "The Mishra Family.",
@@ -17,18 +13,23 @@ const requestNames2 = [
 
 export default function Weather() {
   return (
-    <section
-      id="weather"
-      className="w-full scroll-mt-6 px-0 md:px-10 flex flex-col items-center gap-16"
-    >
-      {/* Weather card */}
-
-      {/* Special request card */}
+   <section
+  id="weather"
+  className="w-full scroll-mt-6 flex flex-col items-center"
+>
+      {/* RSVP Card */}
       <div
-        className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#BC610A] to-[#BC610A]
-        border border-[#a8641a]/60 px-6 py-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.25)] mt-26"
+        className="
+  w-full max-w-none h-95
+  rounded-2xl
+  bg-[url('/assets/rsvp_bg.webp')]
+  bg-cover bg-center bg-no-repeat
+  px-5 py-10
+  text-center  shadow-[0_20px_50px_rgba(0,0,0,0.15)]
+  my-8
+"
       >
-        <p className="text-[22px] tracking-[0.3em] font-bold uppercase text-[#fff]">
+        <p className="text-4xl sm:text-[32px] tracking-[0.2em] font-bold uppercase text-[#89210C] mt-10 italianno-regular">
           RSVP
         </p>
 
@@ -36,18 +37,18 @@ export default function Weather() {
           {requestNames.map((name) => (
             <p
               key={name}
-              className="text-[22px] md:text-2xl text-[#f6e6dc] font-serif"
+              className="text-xl sm:text-2xl text-[#89210C] font-serif"
             >
               {name}
             </p>
           ))}
         </div>
 
-        <div className="mt-1 space-y-2">
+        <div className="mt-3 space-y-2">
           {requestNames2.map((name) => (
             <p
               key={name}
-              className="text-[16px]  md:text-2xl text-[#f6e6dc] font-serif"
+              className="text-base sm:text-lg md:text-xl text-[#89210C] font-serif"
             >
               {name}
             </p>
