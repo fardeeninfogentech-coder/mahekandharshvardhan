@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { SectionDivider } from "./Events";
 
 export default function MarriageCountdown() {
   const TARGET_DATE = new Date("2027-01-26").getTime();
@@ -54,8 +55,9 @@ export default function MarriageCountdown() {
   return (
     <>
       <div className="bg-[url('/assets/bg_four.webp')] bg-cover bg-no-repeat">
-        <h2 className="text-[30px] md:text-xl lg:text-[16px] text-center text-[#BC610A] pt-10 md:pt-11 lg:pt-10 3xl:pt-25 parisienne-regular font-semibold">
-          Counting down to their Forever:
+        <SectionDivider />
+        <h2 className="text-[30px] md:text-xl lg:text-[16px] text-center text-[#BC610A] cormorant-garamond  font-semibold">
+          Counting down to <span className="text-[35px] md:text-xl lg:text-[16px] text-center text-[#BC610A] italianno-regular font-semibold">Their</span> Forever:
         </h2>
 
         <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">

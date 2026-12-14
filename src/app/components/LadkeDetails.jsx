@@ -11,7 +11,7 @@ export default function LadkeDetails() {
 
   return (
     <>
-      <div className="mx-auto w-full max-w-4xl text-center md:p-2 mt-4">
+      <div className="mx-auto w-full max-w-4xl text-center md:px-2 md:pt-2 mt-4">
         <br />
         <p className="text-[17px] md:text-2xl text-[#BC610A] playfair-display">
           With the blessings of the Almighty, please join us to celebrate

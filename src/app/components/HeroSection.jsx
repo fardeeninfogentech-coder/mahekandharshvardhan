@@ -26,9 +26,9 @@ export default function HeroSection() {
           <div className=" sm:px-8 md:px-12 lg:px-16 px-10">
             <div className="mt-0 flex flex-col items-center justify-center md:mt-8">
               <img
-                src="/assets/ganesha.png"
+                src="/assets/ganeshjiupdated.png"
                 alt="Shree Ganesh"
-                className="w-[100px] sm:w-[120px] md:w-[150px]"
+                className="w-[150px] sm:w-[170px] md:w-[200px]"
               />
               <p className="text-[14px] md:text-2xl text-[#BC610A] playfair-display text-center mt-3">
                 वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। <br />

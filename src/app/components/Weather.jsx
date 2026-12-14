@@ -26,7 +26,7 @@ export default function Weather() {
   bg-cover bg-center bg-no-repeat
   px-5 py-10
   text-center  shadow-[0_20px_50px_rgba(0,0,0,0.15)]
-  my-8
+  mb-8
 "
       >
         <p className="text-4xl sm:text-[32px] tracking-[0.2em] font-bold uppercase text-[#89210C] mt-10 italianno-regular">
