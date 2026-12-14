@@ -100,18 +100,18 @@ export default function Events() {
           {/* <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2> */}
-          <h2 className="text-[#f0d9a4] italianno-regular text-[32px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
+          <h2 className="text-[#f0d9a4] italianno-regular text-[30px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
             Glitter & Grooves
           </h2>
-          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-3 text-center">
             Saturday, 23rd January 2027
           </p>
-          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-3 text-center">
             Tilak - 5:15 pm <br /> Sangeet - 7:15 pm
           </p>
 
-          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-2 text-center">
             Royal Courtyard <br /> Nalban
           </p>
 
@@ -263,7 +263,7 @@ export default function Events() {
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
             <b>Baraat -</b> 2:15 pm
           </p>
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2 text-center">
             Ground Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
