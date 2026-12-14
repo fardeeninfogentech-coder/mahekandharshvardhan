@@ -125,7 +125,7 @@ export default function Events() {
           </a>
         </div>
       </div>
-      {/* new code */}
+      {/* new code  check*/}
 
       <SectionDivider />
 
