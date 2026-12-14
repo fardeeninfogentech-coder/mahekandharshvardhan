@@ -57,7 +57,7 @@ export default function MarriageCountdown() {
       <div className="bg-[url('/assets/bg_four.webp')] bg-cover bg-no-repeat">
         <SectionDivider />
         <h2 className="text-[30px] md:text-xl lg:text-[16px] text-center text-[#BC610A] cormorant-garamond  font-semibold">
-          Counting down to <span className="text-[35px] md:text-xl lg:text-[16px] text-center text-[#BC610A] italianno-regular font-semibold">Their</span> Forever:
+          Counting down to <span className="text-[35px] md:text-xl lg:text-[16px] text-center text-[#BC610A] italianno-regular font-bold">Their</span> Forever:
         </h2>
 
         <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">
