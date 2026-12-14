@@ -54,7 +54,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
     setTimeout(() => {
       setShow(false);
       onFinish?.();
-    }, 700);
+    }, 700 );
   };
 
   if (!show) return null;
