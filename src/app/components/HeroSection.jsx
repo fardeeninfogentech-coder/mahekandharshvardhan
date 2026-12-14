@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <>
       {/* STICKY BACKGROUND SECTION */}
-      <section className="relative w-full">
+      <section className="relative w-full overflow-x-clip">
         <div
           className="sticky top-0 w-full min-h-screen -mb-[100vh] bg-top bg-no-repeat"
           style={{
@@ -23,7 +23,7 @@ export default function HeroSection() {
             alt="Shree Ganesh"
             className="w-full"
           />
-          <div className=" sm:px-8 md:px-12 lg:px-16 px-10">
+          <div className="w-full sm:px-8 md:px-12 lg:px-16 px-10">
             <div className="mt-0 flex flex-col items-center justify-center md:mt-8">
               <img
                 src="/assets/ganeshjiupdated.png"
@@ -57,9 +57,9 @@ export default function HeroSection() {
             alt="Shree Ganesh"
             className="w-full mt-20"
           />
-           <Venues />
+          <Venues />
         </div>
-       
+
       </section>
     </>
   );

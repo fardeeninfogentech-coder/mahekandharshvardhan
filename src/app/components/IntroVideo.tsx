@@ -20,14 +20,14 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
       document.body.style.top = "";
       document.body.style.left = "";
       document.body.style.right = "";
-      document.body.style.overflow = "auto";
+      document.body.style.overflow = "";
     }
     return () => {
       document.body.style.position = "";
       document.body.style.top = "";
       document.body.style.left = "";
       document.body.style.right = "";
-      document.body.style.overflow = "auto";
+      document.body.style.overflow = "";
     };
   }, [show]);
 
@@ -64,7 +64,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
       className={`fixed inset-0 z-[999999] cursor-pointer transition-opacity duration-700 ${
         hide ? "opacity-0 pointer-events-none" : "opacity-100"
       }`}
-      style={{ width: "100vw", height: "100%" }}
+      style={{ height: "100%" }}
     >
       <video
         ref={videoRef}

@@ -60,8 +60,8 @@ export default function MarriageCountdown() {
           Counting down to <span className="text-[35px] md:text-xl lg:text-[16px] text-center text-[#BC610A] italianno-regular font-bold">Their</span> Forever:
         </h2>
 
-        <div className="flex md:gap-12 gap-2 justify-center items-center mt-6">
-          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+        <div className="flex md:gap-12 sm:gap-2 gap-1.5 justify-center items-center mt-6">
+          <div className="border px-2.5 sm:px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
             <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.days}
@@ -70,7 +70,7 @@ export default function MarriageCountdown() {
               Days{" "}
             </h2>
           </div>
-          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md ">
+          <div className="border px-2.5 sm:px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md ">
             <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.hours}
@@ -79,7 +79,7 @@ export default function MarriageCountdown() {
               Hours
             </h2>
           </div>
-          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+          <div className="border px-2.5 sm:px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
             <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {" "}
               {timeLeft.minutes}
@@ -88,7 +88,7 @@ export default function MarriageCountdown() {
               Minutes
             </h2>
           </div>
-          <div className="border px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
+          <div className="border px-2.5 sm:px-4 py-1 bg-[#F8F4EA] border-[#BC610A] rounded-md">
             <h2 className="text-[26px] md:text-4xl lg:text-[52px] text-center text-[#BC610A] playfair-display w-10">
               {timeLeft.seconds}
             </h2>

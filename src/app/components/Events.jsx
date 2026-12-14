@@ -100,14 +100,14 @@ export default function Events() {
           {/* <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2> */}
-          <h2 className="text-[#f0d9a4] italianno-regular text-[32px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#f0d9a4] italianno-regular text-[32px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
             Glitter & Grooves
           </h2>
-          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3 text-center">
             Saturday, 23rd January 2027
           </p>
-          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#f0d9a4] playfair-display text-base md:text-lg mt-3 text-center">
             Tilak - 5:15 pm <br /> Sangeet - 7:15 pm
           </p>
 
@@ -152,27 +152,27 @@ export default function Events() {
 
         {/* Content */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-37 md:pt-60 lg:pt-80">
-          <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
             Bhaat & Mehendi
           </h2>
-          <h2 className="text-[#8B2635] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#8B2635] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
             (Tints of Tradition)
           </h2>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3 text-center">
             Sunday, 24th January 2027
           </p>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2 text-center">
             <b> Mehendi -</b> 11:15 am <br />
             <b> Bhaat -</b> 1:15 pm
           </p>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2 text-center">
             14th Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display text-center"
             target="_blank"
           >
             See the route
@@ -194,17 +194,17 @@ export default function Events() {
 
         {/* Content on Top */}
         <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-45 md:mt-70 lg:mt-40">
-          <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold text-center">
             Haldi
           </h2>
-          <h2 className="text-[#BC610A] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          <h2 className="text-[#BC610A] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
             (The Denim - Yellow Affair)
           </h2>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3 text-center">
             Tuesday, 26th January 2027
           </p>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2">
+          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2 text-center">
             8:15 am
           </p>
 
@@ -215,7 +215,7 @@ export default function Events() {
 
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display text-center"
             target="_blank"
             rel="noopener noreferrer"
           >
