@@ -38,16 +38,19 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
     }
   }, []);
 
-  const playVideo = async () => {
-    if (!videoRef.current || started) return;
-    try {
-      setStarted(true);
-      await videoRef.current.play();
-    } catch (e) {
-      setStarted(false);
-      console.log(e);
-    }
-  };
+ const playVideo = async () => {
+  if (!videoRef.current || started) return;
+  try {
+    setStarted(true);
+
+    videoRef.current.playbackRate = 3.0; // Video speed increase
+
+    await videoRef.current.play();
+  } catch (e) {
+    setStarted(false);
+    console.log(e);
+  }
+};
 
   const handleEnd = () => {
     setHide(true);
@@ -85,7 +88,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
           pointerEvents: "none",
         }}
       >
-        <source src="/assets/introvideo.webm" type="video/mp4" />
+        <source src="/assets/introvideo.mp4" type="video/mp4" />
       </video>
     </div>
   );

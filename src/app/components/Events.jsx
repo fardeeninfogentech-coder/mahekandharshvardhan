@@ -67,9 +67,9 @@ export default function Events() {
       </p> */}
       <h2
         className="text-[#BC610A] cormorant-garamond text-center
-            md:text-5xl text-[30px] lg:text-[80px] leading-tight font-semibold"
+            md:text-5xl text-[28px] lg:text-[80px] leading-tight font-semibold"
       >
-        The Wedding Festivities
+        The Wedding Festivities ~
       </h2>
 
       {/* <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
@@ -96,13 +96,13 @@ export default function Events() {
         </Reveal>
 
         {/* Content .*/}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-44 md:pt-100">
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-36 md:pt-100">
           {/* <h2 className="text-[#f0d9a4] great-vibes-regular text-[28px] md:text-5xl lg:text-[40px] leading-tight font-semibold ">
             Tilak & Sangeet
           </h2> */}
-          <h2 className="text-[#f0d9a4] italianno-regular text-[30px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
+          <h2 className="text-[#f0d9a4] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
 
-            Glitter & Grooves
+            Glitter & <br/>Grooves
           </h2>
           <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-3 text-center">
             Saturday, 23rd January 2027
@@ -119,7 +119,7 @@ export default function Events() {
             href="https://maps.app.goo.gl/HkQeGZ859eLwJFb87"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#f0d9a4] underline text-[14px] mt-1 playfair-display"
+            className="text-[#f0d9a4] underline text-[13px] playfair-display"
           >
             See the route
           </a>
@@ -153,12 +153,12 @@ export default function Events() {
 
         {/* Content */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-37 md:pt-60 lg:pt-80">
-          <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
+          {/* <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
             Bhaat & Mehendi
-          </h2>
-          <h2 className="text-[#8B2635] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
+          </h2> */}
+          <h2 className="text-[#8B2635] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
-            (Tints of Tradition)
+            Tints <span  className="pr-2">of</span>  Tradition
           </h2>
           <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3 text-center">
             Sunday, 24th January 2027
@@ -173,7 +173,7 @@ export default function Events() {
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#8B2635] underline md:text-sm text-[14px] mt-1 playfair-display text-center"
+            className="text-[#8B2635] underline md:text-sm text-[13px] playfair-display text-center"
             target="_blank"
           >
             See the route
@@ -195,12 +195,12 @@ export default function Events() {
 
         {/* Content on Top */}
         <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-45 md:mt-70 lg:mt-40">
-          <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold text-center">
+          {/* <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold text-center">
             Haldi
-          </h2>
-          <h2 className="text-[#BC610A] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
+          </h2> */}
+          <h2 className="text-[#BC610A] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
 
-            (The Denim - Yellow Affair)
+            The Denim - Yellow Affair
           </h2>
           <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3 text-center">
             Tuesday, 26th January 2027
@@ -216,7 +216,7 @@ export default function Events() {
 
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#BC610A] underline md:text-sm text-[14px] mt-1 playfair-display text-center"
+            className="text-[#BC610A] underline md:text-sm text-[13px] playfair-display text-center"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -227,7 +227,7 @@ export default function Events() {
 
       <SectionDivider />
 
-      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[900px] lg:min-h-[900px]">
+      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[540px] md:min-h-[900px] lg:min-h-[900px]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -250,10 +250,10 @@ export default function Events() {
 
         {/* Content */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-34 md:pt-60 lg:pt-100">
-          <h2 className="text-[#5A5B33] great-vibes-regular text-[30px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
+          {/* <h2 className="text-[#5A5B33] great-vibes-regular text-[30px] md:text-3xl lg:text-[40px] leading-tight font-semibold">
             Wedding
-          </h2>
-          <h2 className="text-[#5A5B33] italianno-regular text-[24px] md:text-4xl lg:text-[40px] leading-tight font-semibold">
+          </h2> */}
+          <h2 className="text-[#5A5B33] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
 
             (Entwined In Eternity)
           </h2>
@@ -270,7 +270,7 @@ export default function Events() {
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#5A5B33] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#5A5B33] underline md:text-sm text-[13px] playfair-display"
             target="_blank"
           >
             See the route
@@ -287,7 +287,7 @@ export default function Events() {
 
           <a
             href="https://maps.app.goo.gl/YEc5V4F3TKtac7Ye7"
-            className="text-[#5A5B33] underline md:text-sm text-[14px] mt-1 playfair-display"
+            className="text-[#5A5B33] underline md:text-sm text-[13px] playfair-display"
             target="_blank"
           >
             See the route
