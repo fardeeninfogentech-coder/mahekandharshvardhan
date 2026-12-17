@@ -55,7 +55,7 @@ export default function HeroSection() {
           <img
             src="/assets/bg_bottom.webp"
             alt="Shree Ganesh"
-            className="w-full mt-20"
+            className="w-full"
           />
           <Venues />
         </div>

@@ -5,10 +5,8 @@ const requestNames = ["Awaiting your presence,"];
 
 const requestNames2 = [
   "The Mishra Family.",
-  "Mahesh Kumar Mishra",
-  "9831051939",
-  "Rajeev Kumar Mishra",
-  "9831699999",
+  
+  
 ];
 
 export default function Weather() {
@@ -48,11 +46,29 @@ export default function Weather() {
           {requestNames2.map((name) => (
             <p
               key={name}
-              className="text-base sm:text-lg md:text-xl text-[#89210C] font-serif"
+              className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond"
             >
               {name}
             </p>
           ))}
+
+
+            <p
+            
+              className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5"
+            >
+            Mahesh Kumar Mishra <br/>
+  9831051939
+            </p>
+
+
+             <p
+            
+              className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5"
+            >
+           Rajeev Kumar Mishra <br/>
+  9831699999
+            </p>
         </div>
       </div>
     </section>
