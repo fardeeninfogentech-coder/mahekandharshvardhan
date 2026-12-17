@@ -61,10 +61,19 @@ export default function Events() {
       id="itinerary"
       className="flex scroll-mt-6 flex-col justify-center items-center"
     >
-      <SectionDivider />
-      {/* <p className="md:text-2xl text-[16px] text-[#BC610A] playfair-display">
-        Three days of celebration
-      </p> */}
+     <div className="flex items-center w-full mt-12 mb-9 md:my-14">
+      <div className="flex-1">
+        <div className="border-t-2 border-[#BC610A]" />
+        <div className="border-t border-[#BC610A] mt-1" />
+      </div>
+
+      <span className="mx-4 text-[#BC610A] text-lg leading-none">✦</span>
+
+      <div className="flex-1">
+        <div className="border-t-2 border-[#BC610A]" />
+        <div className="border-t border-[#BC610A] mt-1" />
+      </div>
+    </div>
       <h2
         className="text-[#BC610A] cormorant-garamond text-center
             md:text-5xl text-[28px] lg:text-[80px] leading-tight font-semibold"
@@ -255,7 +264,7 @@ export default function Events() {
           </h2> */}
           <h2 className="text-[#5A5B33] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
 
-            (Entwined In Eternity)
+            Entwined In <br/>Eternity
           </h2>
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-3">
             Tuesday, 26th January 2027

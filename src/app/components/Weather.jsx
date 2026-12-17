@@ -1,7 +1,7 @@
 
 "use client";
 
-const requestNames = ["Awaiting your presence"];
+const requestNames = ["Awaiting your presence,"];
 
 const requestNames2 = [
   "The Mishra Family.",
@@ -29,7 +29,7 @@ export default function Weather() {
   mb-8
 "
       >
-        <p className="text-4xl sm:text-[32px] tracking-[0.2em] font-bold uppercase text-[#89210C] mt-10 italianno-regular">
+        <p className="text-[28px] sm:text-[32px] tracking-[0.2em] font-bold uppercase text-[#89210C] mt-10 great-vibes-regular">
           RSVP
         </p>
 
