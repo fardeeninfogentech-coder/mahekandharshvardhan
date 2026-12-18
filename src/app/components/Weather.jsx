@@ -8,7 +8,7 @@ export default function Weather() {
   return (
     <section
       id="weather"
-      className="w-full scroll-mt-6 flex flex-col items-center"
+      className="w-full flex flex-col items-center -mt-3"
     >
       {/* RSVP Card */}
       <div
@@ -21,7 +21,7 @@ export default function Weather() {
   mb-8
 "
       >
-        <p className="text-[28px] sm:text-[32px] tracking-[0.2em] font-semibold font-serif uppercase text-[#89210C] mt-10">
+        <p className="text-[28px] sm:text-[32px] tracking-[0.2em] font-semibold font-serif uppercase text-[#89210C]">
           RSVP
         </p>
 

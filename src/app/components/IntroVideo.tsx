@@ -43,7 +43,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
   try {
     setStarted(true);
 
-    videoRef.current.playbackRate = 3.0; // Video speed increase
+    // videoRef.current.playbackRate = 1.0; 
 
     await videoRef.current.play();
   } catch (e) {
@@ -71,7 +71,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
     >
       <video
         ref={videoRef}
-        poster="/assets/introimage.webp"
+        poster="/assets/hero_video3.png"
         playsInline
         webkit-playsinline="true"
         muted
@@ -88,7 +88,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
           pointerEvents: "none",
         }}
       >
-        <source src="/assets/introvideo.mp4" type="video/mp4" />
+        <source src="/assets/hero_video.mp4" type="video/mp4" />
       </video>
     </div>
   );

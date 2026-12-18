@@ -113,14 +113,14 @@ export default function Events() {
 
             Glitter & <br/>Grooves
           </h2>
-          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-3 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-[17px] md:text-lg mt-3 text-center">
             Saturday, 23rd January 2027
           </p>
-          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-3 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             Tilak - 5:15 pm <br /> Sangeet - 7:15 pm
           </p>
 
-          <p className="text-[#f0d9a4] playfair-display text-sm md:text-lg mt-2 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             Royal Courtyard <br /> Nalban
           </p>
 
@@ -128,7 +128,7 @@ export default function Events() {
             href="https://maps.app.goo.gl/HkQeGZ859eLwJFb87"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#f0d9a4] underline text-[13px] playfair-display"
+            className="text-[#f0d9a4] underline text-[15px] playfair-display"
           >
             See the route
           </a>
@@ -169,20 +169,20 @@ export default function Events() {
 
             Tints <span  className="pr-2">of</span>  Tradition
           </h2>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-3 text-center">
+          <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center">
             Sunday, 24th January 2027
           </p>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             <b> Mehendi -</b> 11:15 am <br />
             <b> Bhaat -</b> 1:15 pm
           </p>
-          <p className="text-[#8B2635] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#8B2635] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             14th Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#8B2635] underline md:text-sm text-[13px] playfair-display text-center"
+            className="text-[#8B2635] underline md:text-sm text-[15px] playfair-display text-center"
             target="_blank"
           >
             See the route
@@ -203,7 +203,7 @@ export default function Events() {
         </Reveal>
 
         {/* Content on Top */}
-        <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-45 md:mt-70 lg:mt-40">
+        <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-40 md:mt-70 lg:mt-40">
           {/* <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold text-center">
             Haldi
           </h2> */}
@@ -211,21 +211,21 @@ export default function Events() {
 
             The Denim - Yellow Affair
           </h2>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-3 text-center">
+          <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
             Tuesday, 26th January 2027
           </p>
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
             8:15 am
           </p>
 
-          <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2 text-center">
-            Ground Floor, Ekta Residency
+          <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
+            Ground Floor, <br/> Ekta Residency
             
           </p>
 
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#BC610A] underline md:text-sm text-[13px] playfair-display text-center"
+            className="text-[#BC610A] underline md:text-sm text-[15px] playfair-display text-center"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -266,37 +266,37 @@ export default function Events() {
 
             Entwined In <br/>Eternity
           </h2>
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-3">
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-3">
             Tuesday, 26th January 2027
           </p>
 
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg text-center mt-2">
             <b>Baraat -</b> 4:15 pm
           </p>
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
             Ground Floor, Ekta Residency <br />
             174/A Maniktala Main Road
           </p>
           <a
             href="https://maps.app.goo.gl/8BQPD19tiuiAmwbd6"
-            className="text-[#5A5B33] underline md:text-sm text-[13px] playfair-display"
+            className="text-[#5A5B33] underline md:text-sm text-[15px] playfair-display"
             target="_blank"
           >
             See the route
           </a>
 
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
-            <b>Varmala -</b> 4:15 pm
-            <br /> <b>Pheras -</b> 7:15 pm
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg text-center mt-2">
+            {/* <b>Varmala -</b> 4:15 pm */}
+             <b>Reception -</b> 7:15 pm
           </p>
 
-          <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2 text-center">
+          <p className="text-[#5A5B33] playfair-display text-[17px] md:text-lg mt-2 text-center leading-4">
             The Maple, P.C. Chandra <br /> Gardens, E.M. Byepass
           </p>
 
           <a
             href="https://maps.app.goo.gl/YEc5V4F3TKtac7Ye7"
-            className="text-[#5A5B33] underline md:text-sm text-[13px] playfair-display"
+            className="text-[#5A5B33] underline md:text-sm text-[15px] playfair-display"
             target="_blank"
           >
             See the route
