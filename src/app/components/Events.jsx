@@ -89,7 +89,7 @@ export default function Events() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
-            src="/assets/sangeet_h.webp"
+            src="/assets/sangeet_h.jpg"
             className="w-full h-full object-fill"
             alt=""
           />
@@ -98,7 +98,7 @@ export default function Events() {
         {/* Top Image */}
         <Reveal from="top" className="relative z-10">
           <img
-            src="/assets/sangeet_top.webp"
+            src="/assets/sangeet_top.png"
             alt="Wedding Logo"
             className="w-full h-auto block"
           />
