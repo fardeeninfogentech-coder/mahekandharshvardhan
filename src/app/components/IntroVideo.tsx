@@ -71,7 +71,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
     >
       <video
         ref={videoRef}
-        poster="/assets/introimage.png"
+        poster="/assets/introimage.webp"
         playsInline
         webkit-playsinline="true"
         muted

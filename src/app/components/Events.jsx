@@ -219,8 +219,8 @@ export default function Events() {
           </p>
 
           <p className="text-[#BC610A] playfair-display text-base md:text-lg mt-2 text-center">
-            Terrace, Ekta Residency <br />
-            174/A Maniktala Main Road
+            Ground Floor, Ekta Residency
+            
           </p>
 
           <a
@@ -271,7 +271,7 @@ export default function Events() {
           </p>
 
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg text-center mt-2">
-            <b>Baraat -</b> 2:15 pm
+            <b>Baraat -</b> 4:15 pm
           </p>
           <p className="text-[#5A5B33] playfair-display text-base md:text-lg mt-2 text-center">
             Ground Floor, Ekta Residency <br />

@@ -1,33 +1,27 @@
-
 "use client";
 
 const requestNames = ["Awaiting your presence,"];
 
-const requestNames2 = [
-  "The Mishra Family.",
-  
-  
-];
+const requestNames2 = ["The Mishra Family."];
 
 export default function Weather() {
   return (
-   <section
-  id="weather"
-  className="w-full scroll-mt-6 flex flex-col items-center"
->
+    <section
+      id="weather"
+      className="w-full scroll-mt-6 flex flex-col items-center"
+    >
       {/* RSVP Card */}
       <div
         className="
-  w-full max-w-none h-95
+  w-full max-w-none
   rounded-2xl
-  bg-[url('/assets/rsvp_bg.webp')]
-  bg-cover bg-center bg-no-repeat
-  px-5 py-10
-  text-center  shadow-[0_20px_50px_rgba(0,0,0,0.15)]
+  
+  px-5 
+  text-center  
   mb-8
 "
       >
-        <p className="text-[28px] sm:text-[32px] tracking-[0.2em] font-bold uppercase text-[#89210C] mt-10 great-vibes-regular">
+        <p className="text-[28px] sm:text-[32px] tracking-[0.2em] font-semibold font-serif uppercase text-[#89210C] mt-10">
           RSVP
         </p>
 
@@ -52,23 +46,15 @@ export default function Weather() {
             </p>
           ))}
 
+          <p className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5">
+            Mahesh Kumar Mishra <br />
+            9831051939
+          </p>
 
-            <p
-            
-              className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5"
-            >
-            Mahesh Kumar Mishra <br/>
-  9831051939
-            </p>
-
-
-             <p
-            
-              className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5"
-            >
-           Rajeev Kumar Mishra <br/>
-  9831699999
-            </p>
+          <p className="text-base sm:text-lg md:text-xl text-[#89210C] cormorant-garamond leading-5.5">
+            Rajeev Kumar Mishra <br />
+            9831699999
+          </p>
         </div>
       </div>
     </section>
