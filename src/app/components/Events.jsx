@@ -61,7 +61,7 @@ export default function Events() {
       id="itinerary"
       className="flex scroll-mt-6 flex-col justify-center items-center"
     >
-     <div className="flex items-center w-full mt-12 mb-9 md:my-14">
+     <div className="flex items-center w-full mt-12 mb-12 md:my-14">
       <div className="flex-1">
         <div className="border-t-2 border-[#BC610A]" />
         <div className="border-t border-[#BC610A] mt-1" />
