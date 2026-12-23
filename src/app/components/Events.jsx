@@ -96,13 +96,13 @@ export default function Events() {
         </div>
 
         {/* Top Image */}
-        <Reveal from="top" className="relative z-10">
+        {/* <Reveal from="top" className="relative z-10">
           <img
             src="/assets/sangeet_top.png"
             alt="Wedding Logo"
             className="w-full h-auto block"
           />
-        </Reveal>
+        </Reveal> */}
 
         {/* Content .*/}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-36 md:pt-100">
@@ -192,15 +192,16 @@ export default function Events() {
 
       <SectionDivider />
 
-      <div className="relative w-full md:w-2/3 flex flex-col items-center justify-center bg-[url('/assets/haldi_n2.webp')]  bg-cover bg-no-repeat rounded-[10px]">
+       <div className="relative w-full md:w-2/3 flex min-h-[520px] flex-col items-center justify-center rounded-[10px] bg-[url('/assets/haldi_n2.webp')] bg-cover bg-no-repeat md:min-h-[750px] lg:min-h-[900px]">
+      {/* <div className="relative w-full md:w-2/3 flex flex-col items-center justify-center bg-[url('/assets/haldi_n2.webp')]  bg-cover bg-no-repeat rounded-[10px]"> */}
         {/* Background Image */}
-        <Reveal from="bottom">
+        {/* <Reveal from="bottom">
           <img
             src="/assets/haldi_bottom.webp"
             alt="Wedding Logo"
             className="w-full rounded-[10px]"
           />
-        </Reveal>
+        </Reveal> */}
 
         {/* Content on Top */}
         <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-40 md:mt-70 lg:mt-40">
@@ -208,7 +209,7 @@ export default function Events() {
             Haldi
           </h2> */}
           <h2 className="text-[#BC610A] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
-
+            
             The Denim - Yellow Affair
           </h2>
           <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
