@@ -215,8 +215,11 @@ export default function Events() {
           <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
             Tuesday, 26th January 2027
           </p>
-          <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
+          {/* <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
             8:15 am
+          </p> */}
+          <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
+            <b> Haldi -</b> 8:15 am <br />
           </p>
 
           <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
