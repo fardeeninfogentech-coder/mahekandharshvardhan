@@ -113,7 +113,7 @@ export default function Events() {
 
             Glitter & <br/>Grooves
           </h2>
-          <p className="text-[#f0d9a4] playfair-display text-[17px] md:text-lg mt-3 text-center">
+          <p className="text-[#f0d9a4] playfair-display text-[16px] md:text-lg mt-3 text-center">
             Saturday, 23rd January 2027
           </p>
           <p className="text-[#f0d9a4] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
